@@ -25,6 +25,8 @@ agent_created: true
 
 # 卫华漫剧·配音与字幕（weihua-manju-peiyin）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「配音稿改写 → 按镜切行 → 时间轴配平 → 输出 SRT」。核心约束：一行字幕只说一件事，念得完、看得清，不与画面信息重复。

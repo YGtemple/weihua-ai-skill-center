@@ -25,6 +25,8 @@ agent_created: true
 
 # 考勤与工时汇总（kaoqin-gongshi-huizong）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「数据对齐 → 三单比对 → 工时计算 → 异常清单」。核心约束：一切以原始记录为准，缺卡就是缺卡，不由模型推断「应该出勤」。

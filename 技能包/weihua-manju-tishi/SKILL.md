@@ -25,6 +25,8 @@ agent_created: true
 
 # 卫华漫剧·镜头提示词（weihua-manju-tishi）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「角色锚定 → 场景锚定 → 逐镜提示词 → 参数建议」。核心约束：角色与场景描述段落在每镜保持一致，只改动作与景别，避免模型每镜重新想象。

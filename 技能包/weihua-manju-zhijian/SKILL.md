@@ -25,6 +25,8 @@ agent_created: true
 
 # 卫华漫剧·成片质检（weihua-manju-zhijian）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「分镜比对 → 五类核查 → 问题定位 → 结论分级」。核心约束：只报可指认的问题（第几镜、第几秒），不给模糊评价。

@@ -25,6 +25,8 @@ agent_created: true
 
 # 询比价汇总对比（xunbijia-huizong-duibi）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「口径确认 → 报价拆项 → 换算到基准 → 差异标注 → 比价表」五步。核心约束：口径由用户先定，换算公式与税率写进表里可复核，模型不做商务决策。

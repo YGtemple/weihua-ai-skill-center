@@ -25,6 +25,8 @@ agent_created: true
 
 # 卫华产品视频脚本（weihua-product-video）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「卖点排序 → 证据配对 → 分秒脚本 → 镜头清单」。核心约束：一句卖点对应一个画面证据，没有证据的卖点不写。

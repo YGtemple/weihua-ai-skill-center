@@ -26,6 +26,8 @@ agent_created: true
 
 # 报名资料自动整理（baoming-ziliao-zhengli）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 将「招标公告 → 报名必传资料清单 → 台账调取 → 文书填充 → Word 汇总 → 核对台账」串成一条可复用流水线，服务起重机械/重型机械企业（河南区域）在各类招标平台上的报名投递。

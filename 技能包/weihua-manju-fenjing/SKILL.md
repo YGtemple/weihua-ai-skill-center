@@ -25,6 +25,8 @@ agent_created: true
 
 # 卫华漫剧·分镜拆解（weihua-manju-fenjing）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「剧本切分 → 镜头编号 → 时长配平 → 交付表格」。核心约束：一镜一个信息点，时长合计必须对得上目标长度，不能靠后期硬剪。

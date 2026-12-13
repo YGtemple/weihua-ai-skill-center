@@ -25,6 +25,8 @@ agent_created: true
 
 # 到货与入库对账（daohuo-ruku-duizhang）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「单据对齐 → 逐行比对 → 差异分类 → 付款清单」四步。核心约束：不替用户认定责任方，只把差异摆出来；金额与数量以单据原文为准。

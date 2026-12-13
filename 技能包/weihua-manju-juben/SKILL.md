@@ -25,6 +25,8 @@ agent_created: true
 
 # 卫华漫剧·剧本脚本（weihua-manju-juben）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 把「真实素材 → 故事线 → 分幕剧本 → 台词旁白」串成一条线。核心约束：所有事实来自用户给的素材，人物可艺术化，数据与客户名不可编。

@@ -25,6 +25,8 @@ agent_created: true
 
 # 安全培训与交底留痕（anquan-peixun-liucun）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「场次识别 → 人员比对 → 材料汇编 → 缺漏清单」四步流水线。核心约束：只归集已有材料，缺的人就是缺，绝不代签、不生成虚假签到。

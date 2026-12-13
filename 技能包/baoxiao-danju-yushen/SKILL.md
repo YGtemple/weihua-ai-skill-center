@@ -25,6 +25,8 @@ agent_created: true
 
 # 报销单据合规预审（baoxiao-danju-yushen）
 
+技能封装设计：YGtemple
+
 ## Overview
 
 「口径加载 → 逐单核对 → 三分类 → 清单输出」。核心约束：判定依据必须是用户提供的制度口径，制度没写的项不判不合规，只标「制度未覆盖，请确认」。
